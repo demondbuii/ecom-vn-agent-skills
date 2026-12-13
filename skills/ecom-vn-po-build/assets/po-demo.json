@@ -1,0 +1,37 @@
+{
+  "po_no": "DRAFT-DEMO-001",
+  "supplier": "Nhà cung cấp giả lập",
+  "warehouse_id": "HCM",
+  "currency": "VND",
+  "payment_terms": "Theo thỏa thuận giả lập",
+  "delivery_terms": "Giao tới kho",
+  "order_date": "2026-12-13",
+  "currency_decimals": 0,
+  "rounding": "half_up_per_line",
+  "requested_arrival": "2026-12-20",
+  "charges": [],
+  "budget_limit": 300000,
+  "lines": [
+    {
+      "line_id": "1",
+      "sku": "DEMO-A",
+      "product_name": "Sản phẩm giả lập",
+      "purchase_unit": "thùng",
+      "price_unit": "thùng",
+      "base_unit": "chiếc",
+      "qty": 2,
+      "quantity_step": 1,
+      "base_per_purchase_unit": 6,
+      "unit_price": 100000,
+      "unit_price_is_final": true,
+      "currency": "VND",
+      "moq": 1,
+      "tax_mode": "not_applicable",
+      "vat_rate": 0,
+      "quote_valid_until": "2026-12-31",
+      "lead_calendar": "calendar_days",
+      "lead_basis": "order_date",
+      "lead_days": 3
+    }
+  ]
+}

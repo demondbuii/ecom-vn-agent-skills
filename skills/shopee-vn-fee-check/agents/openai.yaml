@@ -1,0 +1,3 @@
+interface:
+  display_name: "Kiểm tra phí Shopee"
+  short_description: "Đối chiếu phí và tiền thực nhận theo từng đơn"
