@@ -24,8 +24,9 @@ Bộ này tập trung vào công việc thực tế: tách sàn/shop, đối chi
     git clone https://github.com/demondbuii/ecom-vn-agent-skills.git
 
 Chép các thư mục skill cần dùng bên trong skills/ vào thư mục skill Codex:
-- Windows: $env:USERPROFILE\.codex\skills
-- macOS/Linux: ~/.codex/skills
+
+- Windows: `$env:USERPROFILE\.codex\skills`
+- macOS/Linux: `~/.codex/skills`
 
 Không ghi đè skill trùng tên nếu chưa sao lưu/đối chiếu. Mở chat mới nếu danh sách chưa cập nhật. Các phần hướng dẫn dùng công cụ hiện có của Codex; helper tính toán cần Python 3.8+ sẵn có, dùng -X utf8 trên Windows. Không cần cài gói Python ngoài cho các helper trong kho.
 
