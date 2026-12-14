@@ -4,6 +4,10 @@
 
 Bộ này tập trung vào công việc thực tế: tách sàn/shop, đối chiếu nguồn dữ liệu, tính toán có căn cứ và tạo tài liệu có thể kiểm tra. Phần điều phối, video và mua hàng dùng cho Shopee, TikTok Shop, Lazada; năm skill có tiền tố shopee-vn phục vụ riêng Shopee.
 
+## Phát triển và điều chỉnh cho Việt Nam
+
+Bản Việt Nam do **demondbuii** phát triển và điều chỉnh từ nền tảng mã nguồn mở: xây dựng quy trình và ví dụ bằng tiếng Việt; phân biệt dữ liệu theo sàn/shop, doanh thu Shop/Ads/Affiliate và kho dùng chung; bổ sung bảo vệ cho helper video; viết lại helper mua hàng và bổ sung tồn theo dữ liệu nội địa, kèm kiểm thử.
+
 ## Danh sách
 
 | Skill | Công dụng |
@@ -67,6 +71,8 @@ Từ thư mục kho:
 
 Bộ kiểm thử dùng dữ liệu giả lập và giả lập mạng, kiểm tra số học, ranh giới tệp/API, chế độ chạy thử, phụ đề, tiếp tục tạo clip và mẫu PO. Ca tạo symbolic link có thể bị bỏ qua nếu Windows không cấp quyền. Đây không phải kiểm định mọi API hay bảo đảm bảo mật tuyệt đối.
 
-## Nguồn và phạm vi
+## Ghi nhận, giấy phép và phạm vi
 
-Dự án cộng đồng độc lập; không phải sản phẩm chính thức của các sàn hoặc OpenAI. Duy trì bản Việt Nam: [demondbuii](https://github.com/demondbuii).
+Thông tin ghi nhận nằm trong [NOTICE](NOTICE.md). Thông báo bản quyền và giấy phép MIT của phần kế thừa được giữ trong tệp LICENSE của từng skill. Phần phát triển, kiểm thử và tài liệu bổ sung của bản Việt Nam được phân phối theo [MIT](LICENSE).
+
+Dự án cộng đồng độc lập; không phải sản phẩm chính thức của các sàn hoặc OpenAI. Phát triển và duy trì bản Việt Nam: [demondbuii](https://github.com/demondbuii).
