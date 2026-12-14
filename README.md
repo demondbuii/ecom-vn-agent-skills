@@ -69,8 +69,4 @@ Bộ kiểm thử dùng dữ liệu giả lập và giả lập mạng, kiểm t
 
 ## Nguồn và phạm vi
 
-Điều chỉnh từ [xianglouw/ecom-agent-skills](https://github.com/xianglouw/ecom-agent-skills/tree/e9b7dd34576e3d03fca9a19087a9a5a408a5fe1e), MIT. Xem [NOTICE](NOTICE.md) và LICENSE từng skill.
-
-Kho này gồm tám bản điều chỉnh đã chọn, không gồm mô-đun sổ chứng từ viết tay của bộ gốc. Không chứa báo cáo, dữ liệu đơn hàng, thông tin nhà cung cấp thực tế, kết quả làm việc nội bộ hoặc thông tin đăng nhập.
-
 Dự án cộng đồng độc lập; không phải sản phẩm chính thức của các sàn hoặc OpenAI. Duy trì bản Việt Nam: [demondbuii](https://github.com/demondbuii).
