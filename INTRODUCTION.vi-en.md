@@ -2,50 +2,56 @@
 
 ## Tiếng Việt
 
-Doanh thu tăng, nhưng tiền thực nhận và lượng hàng cần nhập đã rõ chưa?
+File báo cáo khác cột, tiền quyết toán khó đối chiếu, voucher chưa rõ hòa vốn, tồn kho nhiều sàn dễ cộng trùng. Đây là những việc lặp lại tôi muốn AI hỗ trợ theo một luồng rõ ràng.
 
-Tôi phát triển và điều chỉnh E-commerce VN Agent Skills cho người vận hành e-commerce Việt Nam, với 8 skill dùng trong Codex:
+Tôi phát triển và điều chỉnh E-commerce VN Agent Skills cho người vận hành e-commerce Việt Nam. Tám skill có thể cài riêng, gọi riêng hoặc nối thành quy trình:
 
-- Điều phối: chia yêu cầu lớn thành các bước cần làm.
-- Dữ liệu: chuẩn hóa bảng, phát hiện dòng trùng và lỗi.
-- Phí: đối soát khấu trừ và tiền thực nhận.
-- Giá bán: so sánh giá, voucher và điểm hòa vốn.
-- Quảng cáo: đề xuất ngân sách và điều kiện đánh giá.
-- Báo cáo: tách Shop, Ads, Affiliate để đọc đúng kết quả.
-- Video: từ thông số đến ý tưởng, kịch bản và phân cảnh.
-- Mua hàng: đề xuất bổ sung tồn, đối chiếu báo giá và lập đơn mua hàng dự thảo.
+- Điều phối: chọn bước cần làm và dữ liệu cần bàn giao.
+- Phí: đối soát khấu trừ, tiền thực nhận và khoản lệch.
+- Dữ liệu: chuẩn hóa bảng, kiểm tra dòng trùng và lỗi.
+- Giá: so sánh giá, voucher và mức hòa vốn.
+- Video: ý tưởng, câu mở đầu, phân cảnh và prompt.
+- Quảng cáo: ngân sách, kỳ theo dõi, điều kiện điều chỉnh.
+- Mua hàng: kiểm tra kho dùng chung, đề xuất bổ sung, PO dự thảo.
+- Báo cáo: tách nguồn doanh thu, so kỳ và đề xuất việc tiếp theo.
 
-Phần tôi phát triển cho Việt Nam: quy trình tiếng Việt, kiểm tra kho dùng chung và doanh thu trùng nguồn, bảo vệ bổ sung cho công cụ video, viết lại công cụ mua hàng/bổ sung tồn kèm kiểm thử.
+Luồng tham chiếu: phí + dữ liệu → giá → nội dung → quảng cáo → mua hàng khi cần → báo cáo. Một yêu cầu đơn lẻ chỉ chạy phần cần thiết.
 
-Năm skill tập trung Shopee; điều phối, video và mua hàng còn dùng cho bối cảnh TikTok Shop, Lazada. Người vận hành kiểm tra trước khi chốt hành động.
+Đầu ra là bảng/tệp và kết luận có căn cứ. Các công cụ dữ liệu, báo cáo và mua hàng có hỗ trợ Excel; thông tin thiếu và dòng cần kiểm tra được chỉ rõ.
 
-Hướng dẫn và câu lệnh mẫu:
+Phần tôi phát triển cho Việt Nam: quy trình tiếng Việt, kiểm tra doanh thu trùng nguồn và kho dùng chung, bảo vệ bổ sung cho video, viết lại công cụ mua hàng/bổ sung tồn kèm kiểm thử.
+
+Năm skill tập trung Shopee; điều phối, video, mua hàng còn dùng cho bối cảnh TikTok Shop và Lazada.
+
 https://github.com/demondbuii/ecom-vn-agent-skills
 
-Phát triển trên nền tảng mã nguồn mở; ghi nhận và giấy phép nằm trong kho. Mời anh/chị vận hành shop dùng thử và góp ý.
+Phát triển trên nền tảng mã nguồn mở; ghi nhận và giấy phép nằm trong kho. Người vận hành kiểm tra trước khi chốt hành động.
 
 ---
 
 ## English
 
-Revenue is growing. Are net receipts and reorder quantities clear too?
+Mismatched exports, unclear settlement deductions, vouchers without a break-even check and shared inventory counted twice: recurring work needs a clear workflow.
 
-I developed and adapted E-commerce VN Agent Skills for ecommerce operators in Vietnam, with eight Codex skills:
+I developed and adapted E-commerce VN Agent Skills for ecommerce operators in Vietnam. Eight skills can be installed independently, used individually or connected:
 
-- Orchestration: break broad requests into practical steps.
-- Data: normalize tables and flag duplicate or invalid rows.
-- Fees: reconcile deductions and net receipts.
-- Pricing: compare prices, vouchers and break-even points.
-- Ads: propose budgets and review criteria.
-- Reporting: separate Shop, Ads and Affiliate results.
-- Video: turn product facts into concepts, scripts and storyboards.
-- Purchasing: plan replenishment, compare quotes and draft purchase orders.
+- Orchestration: select steps and hand-off inputs.
+- Fees: reconcile deductions, receipts and differences.
+- Data: normalize tables and check duplicates and invalid rows.
+- Pricing: compare prices, vouchers and break-even.
+- Video: concepts, hooks, storyboards and prompts.
+- Ads: budgets, observation periods and review conditions.
+- Purchasing: shared-stock checks, replenishment and draft POs.
+- Review: separate revenue sources, compare periods and set priorities.
 
-My Vietnam-focused work includes Vietnamese workflows, shared-inventory and overlapping-revenue checks, additional video safeguards and a rewritten purchasing/replenishment tool with tests.
+Reference flow: fees + data → pricing → content → ads → purchasing when needed → review. A single job runs only the relevant steps.
 
-Five skills focus on Shopee. Orchestration, video and purchasing also support TikTok Shop and Lazada contexts. Operators review before committing actions.
+Deliverables are reviewable tables/files and supported findings. Data, review and purchasing tools support Excel; missing inputs and rows needing review are identified.
 
-Guides and sample prompts:
+My Vietnam-focused work includes Vietnamese workflows, overlapping-revenue and shared-stock checks, additional video safeguards and a rewritten purchasing/replenishment tool with tests.
+
+Five skills focus on Shopee. Orchestration, video and purchasing also serve TikTok Shop and Lazada contexts.
+
 https://github.com/demondbuii/ecom-vn-agent-skills
 
-Built on an open-source foundation; attribution and licenses are included in the repository. Feedback from store operators is welcome.
+Built on an open-source foundation; attribution and licenses are in the repository. Operators review before committing actions.
