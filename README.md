@@ -6,6 +6,12 @@
 
 [Tiếng Việt](#tiếng-việt) · [English](#english) · [Bài giới thiệu / Introduction](INTRODUCTION.vi-en.md)
 
+## Skill độc lập bổ sung / Additional standalone skill
+
+[Shopee Ads Auto for Codex](standalone/ads-shopee-auto-codex/README.md): bộ mới viết độc lập cho báo cáo Ads, Google Sheets và đề xuất ngân sách theo shop, có workbook mẫu và kiểm thử. Nằm ngoài bộ tám skill ở `skills/`.
+
+A separately authored Shopee Ads reporting workflow with a workbook template and tests; installed independently from the original eight-skill collection.
+
 ## Tiếng Việt
 
 ### Bộ này giải quyết việc gì?

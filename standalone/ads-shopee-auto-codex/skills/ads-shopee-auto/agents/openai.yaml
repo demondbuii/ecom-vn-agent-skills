@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopee Ads cá nhân"
+  short_description: "Đọc Ads, cập nhật Sheet và đề xuất ngân sách theo shop"
+  default_prompt: "Dùng $ads-shopee-auto phân tích dữ liệu Shopee Ads của tôi và cập nhật Google Sheet theo đúng shop, kỳ báo cáo và ngưỡng đã chốt."

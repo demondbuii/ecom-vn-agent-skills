@@ -1,0 +1,14 @@
+{
+  "shop_id": "",
+  "shop_name": "",
+  "spreadsheet_url": "",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "currency": "VND",
+  "grain": "campaign_day",
+  "mode": "recommend_only",
+  "target_roas": null,
+  "break_even_roas": null,
+  "shop_daily_budget_cap_vnd": null,
+  "campaign_daily_budget_cap_vnd": null,
+  "excluded_campaign_ids": []
+}

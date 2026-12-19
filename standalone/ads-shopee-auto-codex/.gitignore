@@ -1,0 +1,11 @@
+config.local.json
+**/config.local.json
+private/
+reports/
+state/
+__pycache__/
+*.pyc
+.env
+*.log
+node_modules/
+*.inspect.ndjson
